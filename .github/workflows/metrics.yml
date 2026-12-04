@@ -60,15 +60,3 @@ jobs:
           plugin_habits: yes
           plugin_habits_charts: yes
           plugin_habits_facts: yes
-
-      - name: Achievements
-        uses: ShawnXxy/metrics@1e49d0b8b932624dd7762147e35ccc137eda09f1
-        with:
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: vl-Arafat
-          filename: metrics.achievements.svg
-          config_timezone: Asia/Dhaka
-          base: ""
-          plugin_achievements: yes
-          plugin_achievements_display: compact
-          plugin_achievements_threshold: C
