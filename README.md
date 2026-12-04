@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=210&section=header&text=Arafat%20Hosen&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Greatness%20is%20Contagious&descAlignY=58&descSize=18" alt="Arafat Hosen" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:58a6ff&height=210&section=header&text=Arafat%20Hosen&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=SWE%20@%20IUT-OIC&descAlignY=58&descSize=18" alt="Arafat Hosen" />
 </p>
  
 <p align="center">
