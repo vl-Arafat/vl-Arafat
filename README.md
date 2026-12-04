@@ -83,14 +83,6 @@ I'm a Software Engineering student at the **Islamic University of Technology (IU
   </tr>
 </table>
  
-<h3 align="center">🏆 Achievements</h3>
-
-<p align="center">
-  <a href="https://github.com/vl-Arafat?achievement=pull-shark&tab=achievements"><img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="110" alt="Pull Shark" title="Pull Shark" /></a>
-  <a href="https://github.com/vl-Arafat?achievement=quickdraw&tab=achievements"><img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="110" alt="Quickdraw" title="Quickdraw" /></a>
-  <a href="https://github.com/vl-Arafat?achievement=yolo&tab=achievements"><img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="110" alt="YOLO" title="YOLO" /></a>
-</p>
- 
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=120&section=footer" alt="" />
 </p>
