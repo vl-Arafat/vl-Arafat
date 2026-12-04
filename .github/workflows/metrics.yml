@@ -62,7 +62,7 @@ jobs:
           plugin_habits_facts: yes
 
       - name: Achievements
-        uses: lowlighter/metrics@latest
+        uses: ShawnXxy/metrics@1e49d0b8b932624dd7762147e35ccc137eda09f1
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           user: vl-Arafat
