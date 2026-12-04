@@ -18,7 +18,7 @@
 I'm a Software Engineering student at the **Islamic University of Technology (IUT-OIC)** in Dhaka, Bangladesh. I build mobile apps and I'm working my way into machine learning.
  
 - 📱 Building Android apps with **Kotlin** and **Flutter**
-- 🤖 Exploring **AI and Machine Learning,LLMs, NLP, Transformers**
+- 🤖 Exploring **AI and Machine Learning, LLMs, NLP, Transformers**
 - 🌱 Sharpening my development and problem-solving skills
 - 🌍 I speak **English, German and Spanish**
  
