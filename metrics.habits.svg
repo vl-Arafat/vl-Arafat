@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="800" height="290" viewBox="0 0 800 290" font-family="Segoe UI, Arial, sans-serif">
 <rect width="800" height="290" rx="10" fill="#0d1117"/>
 <text x="24" y="34" font-size="20" fill="#58a6ff" text-anchor="start">Recent coding habits</text>
-<text x="24" y="58" font-size="13" fill="#c9d1d9" text-anchor="start">Last 84 public commits · busiest hour 17:00 · busiest day Fri · Dhaka time</text>
+<text x="24" y="58" font-size="13" fill="#c9d1d9" text-anchor="start">Last 84 public commits · busiest hour 17:00 · busiest day Thu · Dhaka time</text>
 <text x="24" y="94" font-size="14" fill="#c9d1d9" text-anchor="start">By hour</text>
 <rect x="24.0" y="250.0" width="13.4" height="0.0" rx="2" fill="#1f6feb"/>
 <text x="30.7" y="270" font-size="11" fill="#8b949e" text-anchor="middle">0</text>
@@ -30,10 +30,10 @@
 <rect x="369.0" y="238.9" width="13.4" height="11.1" rx="2" fill="#1f6feb"/>
 <text x="375.7" y="270" font-size="11" fill="#8b949e" text-anchor="middle">18</text>
 <rect x="388.2" y="246.3" width="13.4" height="3.7" rx="2" fill="#1f6feb"/>
-<rect x="407.3" y="213.2" width="13.4" height="36.8" rx="2" fill="#1f6feb"/>
+<rect x="407.3" y="231.6" width="13.4" height="18.4" rx="2" fill="#1f6feb"/>
 <rect x="426.5" y="250.0" width="13.4" height="0.0" rx="2" fill="#1f6feb"/>
 <text x="433.2" y="270" font-size="11" fill="#8b949e" text-anchor="middle">21</text>
-<rect x="445.7" y="194.7" width="13.4" height="55.3" rx="2" fill="#1f6feb"/>
+<rect x="445.7" y="176.3" width="13.4" height="73.7" rx="2" fill="#1f6feb"/>
 <rect x="464.8" y="187.4" width="13.4" height="62.6" rx="2" fill="#1f6feb"/>
 <text x="528" y="94" font-size="14" fill="#c9d1d9" text-anchor="start">By day</text>
 <rect x="528.0" y="250.0" width="25.0" height="0.0" rx="2" fill="#1f6feb"/>
